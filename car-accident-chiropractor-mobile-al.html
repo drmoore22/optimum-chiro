@@ -806,6 +806,7 @@ svg .arrow { stroke: #2a7a6f; stroke-width: 2; fill: none; marker-end: url(#arro
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="stylesheet" href="/mri-compare.css">
+  <link rel="stylesheet" href="/nav.css">
 </head>
 <body>
 
@@ -818,9 +819,13 @@ svg .arrow { stroke: #2a7a6f; stroke-width: 2; fill: none; marker-end: url(#arro
       <li><a href="/services">Services</a></li>
       <li><a href="/whiplash">Whiplash &amp; Trauma</a></li>
       <li><a href="/car-accident-chiropractor-mobile-al">Car Accidents</a></li>
-      <li><a href="/for-attorneys">For Attorneys</a></li>
-      <li><a href="/for-providers">For Providers</a></li>
-      <li><a href="/veteran-evaluations">Veteran Evaluations</a></li>
+      <li class="nav-dropdown"><button type="button" class="nav-parent" aria-haspopup="true">Professionals</button>
+        <ul class="nav-sub">
+          <li><a href="/for-attorneys">For Attorneys</a></li>
+          <li><a href="/for-providers">For Providers</a></li>
+          <li><a href="/veteran-evaluations">Veteran Evaluations</a></li>
+        </ul>
+      </li>
       <li><a href="/blog">Blog</a></li>
       <li><a href="/faq">FAQ</a></li>
       <li><a href="/contact" class="nav-cta">New Patient</a></li>

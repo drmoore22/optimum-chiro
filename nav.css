@@ -11,5 +11,5 @@
 .nav-links.open .nav-dropdown { position: static; }
 .nav-links.open .nav-sub { display: block; position: static; min-width: 0; padding: 0; }
 .nav-links.open .nav-sub::before { display: none; }
-.nav-links.open .nav-sub { display: flex; flex-direction: column; align-items: center; gap: 0.9rem; margin-top: 0.9rem; }
+.nav-links.open .nav-sub { display: flex; flex-direction: column; align-items: center; gap: 0.55rem; margin-top: 0.55rem; margin-bottom: 0.2rem; }
 .nav-links.open .nav-sub a { padding: 0; }
